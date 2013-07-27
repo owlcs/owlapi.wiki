@@ -1,6 +1,6 @@
 # The OWL API
 
-[Download the latest release](https://sourceforge.net/projects/owlapi/files/)
+[Download the latest release](https://sourceforge.net/projects/owlapi/files/) or search for it on [Maven Central](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22net.sourceforge.owlapi%22).
 
 The **OWL API** is a **Java** API for creating, parsing, manipulating and 
 serialising **OWL Ontologies**. Version 3.1 and newer ones are designed for [OWL 2](http://www.w3.org/2007/OWL/)
@@ -8,13 +8,12 @@ serialising **OWL Ontologies**. Version 3.1 and newer ones are designed for [OWL
 The OWL API is released under a dual license mode: **LGPL** and **Apache**. Both licenses are **Open Source**.
 
 The following components are included:
-* An API for OWL 2
-* an in-memory reference implementation for this API
-* RDF/XML, OWL/XML, OWL Functional Syntax, Manchester OWL Syntax, Turtle, KRSS and OBO Flat file parsers and renderers
-* Reasoner interfaces for external reasoners
+* An API for OWL 2.
+* an in-memory reference implementation for this API.
+* RDF/XML, OWL/XML, OWL Functional Syntax, Manchester OWL Syntax, Turtle, KRSS and OBO Flat file parsers and renderers.
+* Reasoner interfaces for external reasoners.
 
-
-Reasoners supporting these interfaces are, at the moment:
+Reasoners known to support these interfaces are:
 * FaCT++
 * HermiT
 * Pellet
