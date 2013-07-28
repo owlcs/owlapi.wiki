@@ -8,11 +8,12 @@ and ensure that all of the jar files are in the application classpath.
 
 Alternatively, use a [Maven dependency](http://search.maven.org/#artifactdetails%7Cnet.sourceforge.owlapi%7Cowlapi-distribution%7C3.4.5%7Cbundle)
  (this example is for 3.4.5)
-`<dependency>
-    <groupId>net.sourceforge.owlapi</groupId>
-    <artifactId>owlapi-distribution</artifactId>
-    <version>3.4.5</version>
-</dependency>`
+
+    <dependency>
+        <groupId>net.sourceforge.owlapi</groupId>
+        <artifactId>owlapi-distribution</artifactId>
+        <version>3.4.5</version>
+    </dependency>`
 
 ## Java version: 6 or newer.
 The latest OWL API requires Java 6 or newer. It has been compiled and tested on Oracle JDK 7.
