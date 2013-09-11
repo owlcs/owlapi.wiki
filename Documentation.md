@@ -33,10 +33,10 @@ The examples below show how to create an instance of this class and how to use i
 
 ## Code examples
 * [The Rough Guide to the OWL API](http://owlapi.sourceforge.net/owled2011_tutorial.pdf), a tutorial presented at OWLED 2011.
-* [Source code](https://sourceforge.net/p/owlapi/code/ci/aef6981535f07a2d0d44c394b9f4d5415f36025a/tree/contract/src/main/java/uk/ac/manchester/owl/owlapi/tutorialowled2011) for The Rough Guide to the OWL API
+* [Source code](https://github.com/owlcs/owlapi/tree/master/contract/src/main/java/uk/ac/manchester/owl/owlapi/tutorialowled2011) for The Rough Guide to the OWL API
 (includes most of the code available in the subsequent examples).
-* [DL Query Example](https://sourceforge.net/p/owlapi/code/ci/aef6981535f07a2d0d44c394b9f4d5415f36025a/tree/contract/src/test/java/org/coode/owlapi/examples) presents an example of how to query an ontology.
-* [Examples](https://sourceforge.net/p/owlapi/code/ci/aef6981535f07a2d0d44c394b9f4d5415f36025a/tree/contract/src/test/java/org/coode/owlapi/examples) include:
+* [DL Query Example](https://github.com/owlcs/owlapi/tree/master/contract/src/test/java/org/coode/owlapi/examples) presents an example of how to query an ontology.
+* [Examples](https://github.com/owlcs/owlapi/tree/master/contract/src/test/java/org/coode/owlapi/examples) include:
 1. How to *load* an ontology.
 2. How to *save* an ontology.
 3. How to obtain references to *entities* (classes, properties, individuals etc.).
@@ -62,17 +62,17 @@ The examples below show how to create an instance of this class and how to use i
 ## More Code Examples
 
 ## Simple Hierarchy
-This [example](http://owlapi.svn.sourceforge.net/viewvc/owlapi/v3/trunk/contract/src/test/java/uk/ac/manchester/owl/owlapi/tutorial/examples/SimpleHierarchyExample.java?view=markup) shows how we can calculate and display a basic ontology hierarchy. The example makes use of an OWLReasoner to calculate the class hierarchy, 
+This [example](https://github.com/owlcs/owlapi/tree/master/contract/src/test/java/uk/ac/manchester/owl/owlapi/tutorial/examples/SimpleHierarchyExample.java) shows how we can calculate and display a basic ontology hierarchy. The example makes use of an OWLReasoner to calculate the class hierarchy, 
 then navigates the structure obtained, printing out basic information for each of the classes.
 The example uses a StructuralReasoner, which returns information about 
 the hierarchy based solely on the assertions that are made in the ontology.
 
 ## Rendering example
-This [example](http://owlapi.svn.sourceforge.net/viewvc/owlapi/v3/trunk/contract/src/test/java/uk/ac/manchester/owl/owlapi/tutorial/examples/RenderingExample.java?view=markup)
+This [example](https://github.com/owlcs/owlapi/tree/master/contract/src/test/java/uk/ac/manchester/owl/owlapi/tutorial/examples/RenderingExample.java)
 shows the definition of a simple renderer. The renderer provided an HTML page describing the entities in the ontology.
 
 ## Closure Axioms
-This [example](http://owlapi.svn.sourceforge.net/viewvc/owlapi/v3/trunk/contract/src/test/java/uk/ac/manchester/owl/owlapi/tutorial/examples/ClosureAxiomsExample.java?view=markup) illustrates manipulation of axioms in an ontology.
+This [example](https://github.com/owlcs/owlapi/tree/master/contract/src/test/java/uk/ac/manchester/owl/owlapi/tutorial/examples/ClosureAxiomsExample.java) illustrates manipulation of axioms in an ontology.
 
 ## Debugging
-This [example](http://owlapi.svn.sourceforge.net/viewvc/owlapi/v3/trunk/contract/src/test/java/uk/ac/manchester/owl/owlapi/tutorial/examples/SimpleHierarchyExample.java?view=markup) illustrates the use of the debugger. The debugger identifies axioms causing inconsistencies in OWL ontologies.
+This [example](https://github.com/owlcs/owlapi/tree/master/contract/src/test/java/uk/ac/manchester/owl/owlapi/tutorial/examples/SimpleHierarchyExample.java?view=markup) illustrates the use of the debugger. The debugger identifies axioms causing inconsistencies in OWL ontologies.
