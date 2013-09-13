@@ -55,7 +55,7 @@ The examples below show how to create an instance of this class and how to use i
 16. How to work with *annotations* such as *labels* and *comments*.
 17. How to save *inferred axioms into a new ontology, or back into an existing ontology.
 18. How two (or more) ontologies can be *merged* in a simple way.
-19. How to '*walk*' over the *asserted structure* of an ontology.
+19. How to 'walk' over the *asserted structure* of an ontology.
 20. How to use `OWLOntologyIRIMapper` to redirect loading and loading of imports.
 21. How to extract a locality based module from an ontology.
 
