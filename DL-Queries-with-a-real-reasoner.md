@@ -40,8 +40,14 @@ public class DLQueriesWithHermiT {
         OWLOntology ontology = manager
                 .loadOntologyFromOntologyDocument(new StringDocumentSource(koala));
         // We need a reasoner to do our query answering
+
+
+        // These two lines are the only relevant difference between this code and the original example
         // This example uses HermiT: http://hermit-reasoner.com/
         OWLReasoner reasoner = new Reasoner.ReasonerFactory().createReasoner(ontology);
+
+
+
         ShortFormProvider shortFormProvider = new SimpleShortFormProvider();
         // Create the DLQueryPrinter helper class. This will manage the
         // parsing of input and printing of results
@@ -63,6 +69,8 @@ public class DLQueriesWithHermiT {
             }
         }
 
+
+    // for convenience, the Koala ontology is stored in this string
     private final static String koala = "<?xml version=\\"1.0\\"?>\\n"
             + "<rdf:RDF xmlns:rdf=\\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\\" xmlns:rdfs=\\"http://www.w3.org/2000/01/rdf-schema#\\" xmlns:owl=\\"http://www.w3.org/2002/07/owl#\\" xmlns=\\"http://protege.stanford.edu/plugins/owl/owl-library/koala.owl#\\" xml:base=\\"http://protege.stanford.edu/plugins/owl/owl-library/koala.owl\\">\\n"
             + "  <owl:Ontology rdf:about=\\"\\"/>\\n"
