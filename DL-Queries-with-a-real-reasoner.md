@@ -3,7 +3,7 @@ The choice of this particular reasoner is dictated by the fact that the code is 
 
 However, this has confused some readers: 'how comes no results are displayed in my queries?' is a common question.
 The example below uses a real reasoner, [HermiT](http://hermit-reasoner.com/), to back up the same code you can find in the DLQueryExample.java file.
-
+```
     import java.io.*;
     import java.util.*;
     
@@ -204,4 +204,4 @@ The example below uses a real reasoner, [HermiT](http://hermit-reasoner.com/), t
             sb.append("\n");
         }
     }
-    
+``` 
