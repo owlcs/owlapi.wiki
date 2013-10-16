@@ -179,6 +179,7 @@ The example below uses a real reasoner, [HermiT](http://hermit-reasoner.com/), t
                     printEntities("SubClasses", subClasses, sb);
                     Set<OWLNamedIndividual> individuals = dlQueryEngine.getInstances(classExpression, true);
                     printEntities("Instances", individuals, sb);
+                    System.out.println(sb.toString());
                 } catch (ParserException e) {
                     System.out.println(e.getMessage());
                 }
