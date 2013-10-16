@@ -4,34 +4,47 @@ The choice of this particular reasoner is dictated by the fact that the code is 
 However, this has confused some readers: 'how comes no results are displayed in my queries?' is a common question.
 The example below uses a real reasoner, [HermiT](http://hermit-reasoner.com/), to back up the same code you can find in the DLQueryExample.java file.
 
-    import java.io.BufferedReader;
-    import java.io.InputStreamReader;
-    import java.util.Collections;
-    import java.util.Set;
+    import java.io.*;
+    import java.util.*;
     
     import org.coode.owlapi.manchesterowlsyntax.ManchesterOWLSyntaxEditorParser;
     import org.semanticweb.HermiT.Reasoner;
     import org.semanticweb.owlapi.apibinding.OWLManager;
-    import org.semanticweb.owlapi.expression.OWLEntityChecker;
-    import org.semanticweb.owlapi.expression.ParserException;
-    import org.semanticweb.owlapi.expression.ShortFormEntityChecker;
+    import org.semanticweb.owlapi.expression.*;
     import org.semanticweb.owlapi.io.StringDocumentSource;
-    import org.semanticweb.owlapi.model.OWLClass;
-    import org.semanticweb.owlapi.model.OWLClassExpression;
-    import org.semanticweb.owlapi.model.OWLDataFactory;
-    import org.semanticweb.owlapi.model.OWLEntity;
-    import org.semanticweb.owlapi.model.OWLNamedIndividual;
-    import org.semanticweb.owlapi.model.OWLOntology;
-    import org.semanticweb.owlapi.model.OWLOntologyManager;
-    import org.semanticweb.owlapi.reasoner.Node;
-    import org.semanticweb.owlapi.reasoner.NodeSet;
-    import org.semanticweb.owlapi.reasoner.OWLReasoner;
-    import org.semanticweb.owlapi.util.BidirectionalShortFormProvider;
-    import org.semanticweb.owlapi.util.BidirectionalShortFormProviderAdapter;
-    import org.semanticweb.owlapi.util.ShortFormProvider;
-    import org.semanticweb.owlapi.util.SimpleShortFormProvider;
+    import org.semanticweb.owlapi.model.*;
+    import org.semanticweb.owlapi.reasoner.*;
+    import org.semanticweb.owlapi.util.*;
     
     public class DLQueryExampleWithHermiT {
+    
+        public static void main(String[] args) throws Exception {
+            // Load an example ontology.
+            OWLOntologyManager manager = OWLManager.createOWLOntologyManager();
+            OWLOntology ontology = manager.loadOntologyFromOntologyDocument(new StringDocumentSource(koala));
+            // We need a reasoner to do our query answering
+            // This example uses HermiT: http://hermit-reasoner.com/
+            OWLReasoner reasoner = new Reasoner.ReasonerFactory().createReasoner(ontology);
+            ShortFormProvider shortFormProvider = new SimpleShortFormProvider();
+            // Create the DLQueryPrinter helper class. This will manage the
+            // parsing of input and printing of results
+            DLQueryPrinter dlQueryPrinter = new DLQueryPrinter(new DLQueryEngine(reasoner, shortFormProvider), shortFormProvider);
+            // Enter the query loop. A user is expected to enter class
+            // expression on the command line.
+            BufferedReader br = new BufferedReader(new InputStreamReader(System.in, "UTF-8"));
+            while (true) {
+                System.out.println("Type a class expression in Manchester Syntax and press Enter (or press x to exit):");
+                String classExpression = br.readLine();
+                // Check for exit condition
+                if (classExpression == null || classExpression.equalsIgnoreCase("x")) {
+                    break;
+                }
+                dlQueryPrinter.askQuery(classExpression.trim());
+                System.out.println();
+            }
+        }
+
+        // a small ontology stored in a string, to save the need to load it from a file or a URL
         private final static String koala = "<?xml version=\"1.0\"?>\n"
                 + "<rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\" xmlns:rdfs=\"http://www.w3.org/2000/01/rdf-schema#\" xmlns:owl=\"http://www.w3.org/2002/07/owl#\" xmlns=\"http://protege.stanford.edu/plugins/owl/owl-library/koala.owl#\" xml:base=\"http://protege.stanford.edu/plugins/owl/owl-library/koala.owl\">\n"
                 + "  <owl:Ontology rdf:about=\"\"/>\n"
@@ -60,32 +73,6 @@ The example below uses a real reasoner, [HermiT](http://hermit-reasoner.com/), t
                 + "  <owl:FunctionalProperty rdf:ID=\"hasGender\"><rdfs:range rdf:resource=\"#Gender\"/><rdf:type rdf:resource=\"http://www.w3.org/2002/07/owl#ObjectProperty\"/><rdfs:domain rdf:resource=\"#Animal\"/></owl:FunctionalProperty>\n"
                 + "  <owl:FunctionalProperty rdf:ID=\"isHardWorking\"><rdfs:range rdf:resource=\"http://www.w3.org/2001/XMLSchema#boolean\"/><rdfs:domain rdf:resource=\"#Person\"/><rdf:type rdf:resource=\"http://www.w3.org/2002/07/owl#DatatypeProperty\"/></owl:FunctionalProperty>\n"
                 + "  <Degree rdf:ID=\"MA\"/>\n" + "</rdf:RDF>";
-    
-        public static void main(String[] args) throws Exception {
-            // Load an example ontology.
-            OWLOntologyManager manager = OWLManager.createOWLOntologyManager();
-            OWLOntology ontology = manager.loadOntologyFromOntologyDocument(new StringDocumentSource(koala));
-            // We need a reasoner to do our query answering
-            // This example uses HermiT: http://hermit-reasoner.com/
-            OWLReasoner reasoner = new Reasoner.ReasonerFactory().createReasoner(ontology);
-            ShortFormProvider shortFormProvider = new SimpleShortFormProvider();
-            // Create the DLQueryPrinter helper class. This will manage the
-            // parsing of input and printing of results
-            DLQueryPrinter dlQueryPrinter = new DLQueryPrinter(new DLQueryEngine(reasoner, shortFormProvider), shortFormProvider);
-            // Enter the query loop. A user is expected to enter class
-            // expression on the command line.
-            BufferedReader br = new BufferedReader(new InputStreamReader(System.in, "UTF-8"));
-            while (true) {
-                System.out.println("Type a class expression in Manchester Syntax and press Enter (or press x to exit):");
-                String classExpression = br.readLine();
-                // Check for exit condition
-                if (classExpression == null || classExpression.equalsIgnoreCase("x")) {
-                    break;
-                }
-                dlQueryPrinter.askQuery(classExpression.trim());
-                System.out.println();
-            }
-        }
     }
 
     class DLQueryEngine {
