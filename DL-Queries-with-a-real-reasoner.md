@@ -23,8 +23,12 @@ The example below uses a real reasoner, [HermiT](http://hermit-reasoner.com/), t
             OWLOntologyManager manager = OWLManager.createOWLOntologyManager();
             OWLOntology ontology = manager.loadOntologyFromOntologyDocument(new StringDocumentSource(koala));
             // We need a reasoner to do our query answering
+
+            // The next two lines are the only significant difference between this example and the original one
             // This example uses HermiT: http://hermit-reasoner.com/
             OWLReasoner reasoner = new Reasoner.ReasonerFactory().createReasoner(ontology);
+
+
             ShortFormProvider shortFormProvider = new SimpleShortFormProvider();
             // Create the DLQueryPrinter helper class. This will manage the
             // parsing of input and printing of results
