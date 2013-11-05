@@ -35,7 +35,7 @@ Version 3.0.0 was developed primarily at the University of Manchester.
 More recent versions, starting with 3.3.0, are maintained by Matthew Horridge, currently in Stanford, 
 and Ignazio Palmisano, currently a visiting fellow at Manchester University. 
 Many contributions and bug fixes have also been provided by the OWL API users community, 
-which can be found on the [OWLAPI mailing list](owlapi-developer@lists.sourceforge.net).
+which can be found on the [OWLAPI mailing list](mailto:owlapi-developer@lists.sourceforge.net).
 
 Other contributors include:
 * [Clark &amp; Parsia LLC](http://clarkparsia.com) which contributed explanation and modularity code.
