@@ -49,6 +49,10 @@ or even if you are irked by some parts of the current design and wish to have yo
 you are welcome to propose them: fill in an issue or email the list with your proposal.
 Or, implement the change you would like to see in the API and issue a pull request.
 
+# Documentation
+
+https://github.com/owlcs/owlapi/wiki/_pages
+
 # Acknowledgements
 
 The OWL API development is supported by various toolmakers:
