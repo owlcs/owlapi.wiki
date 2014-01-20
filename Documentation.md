@@ -75,4 +75,4 @@ shows the definition of a simple renderer. The renderer provided an HTML page de
 This [example](https://github.com/owlcs/owlapi/tree/master/contract/src/test/java/uk/ac/manchester/owl/owlapi/tutorial/examples/ClosureAxiomsExample.java) illustrates manipulation of axioms in an ontology.
 
 ## Debugging
-This [example](https://github.com/owlcs/owlapi/tree/master/contract/src/test/java/uk/ac/manchester/owl/owlapi/tutorial/examples/SimpleHierarchyExample.java?view=markup) illustrates the use of the debugger. The debugger identifies axioms causing inconsistencies in OWL ontologies.
+This [example](https://github.com/owlcs/owlapi/blob/master/contract/src/test/java/uk/ac/manchester/owl/owlapi/tutorial/Debugger.java) illustrates the use of the debugger. The debugger identifies axioms causing inconsistencies in OWL ontologies.
