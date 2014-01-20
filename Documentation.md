@@ -7,16 +7,16 @@ In order to use the API in your own applications, you should [download](https://
 and ensure that all of the jar files are in the application classpath.
 
 Alternatively, use a [Maven dependency](http://search.maven.org/#artifactdetails%7Cnet.sourceforge.owlapi%7Cowlapi-distribution%7C3.4.5%7Cbundle)
- (this example is for 3.4.5)
+ (this example is for 3.4.10)
 
     <dependency>
         <groupId>net.sourceforge.owlapi</groupId>
         <artifactId>owlapi-distribution</artifactId>
-        <version>3.4.5</version>
+        <version>3.4.10</version>
     </dependency>`
 
 ## Java version: 6 or newer.
-The latest OWL API requires Java 6 or newer. It has been compiled and tested on Oracle JDK 7.
+The latest OWL API requires Java 6 or newer. It has been compiled and tested on Oracle JDK 7, and with JDK 8 (preview).
 If you find it not working on any JRE 6 or newer, please let us know in the bug section.
 
 ## Build your own
