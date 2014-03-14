@@ -13,7 +13,7 @@ Alternatively, use a [Maven dependency](http://search.maven.org/#artifactdetails
         <groupId>net.sourceforge.owlapi</groupId>
         <artifactId>owlapi-distribution</artifactId>
         <version>3.4.10</version>
-    </dependency>`
+    </dependency>
 
 ## Java version: 6 or newer.
 The latest OWL API requires Java 6 or newer. It has been compiled and tested on Oracle JDK 7, and with JDK 8 (preview).
