@@ -2,6 +2,9 @@
 
 [Download the latest release](https://sourceforge.net/projects/owlapi/files/) or search for it on [Maven Central](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22net.sourceforge.owlapi%22).
 
+Planning to upgrade to version 4? List of changes that need to be made to migrate from versions 3.4 and 3.5 [here](Migrate3_5_to_4).
+
+
 The **OWL API** is a **Java** API for creating, parsing, manipulating and 
 serialising **OWL Ontologies**. Version 3.1 and newer ones are designed for [OWL 2](http://www.w3.org/2007/OWL/)
 
