@@ -54,7 +54,7 @@ Or, implement the change you would like to see in the API and issue a pull reque
 
 # Documentation
 
-https://github.com/owlcs/owlapi/wiki/_pages
+[All Wiki pages](https://github.com/owlcs/owlapi/wiki/_pages)
 
 # Acknowledgements
 
