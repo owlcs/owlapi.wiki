@@ -258,6 +258,8 @@
 
 **method refactored:** OWLOntologyManager::add/remove/getIRIMappers() : managed through a PriorityCollection and get/setIRIMappers()
 
+**method refactored:** IRI::getFragment() : use IRI::getRemainder(), IRI::getShortForm(), IRI::prefixedBy()
+
 **method arguments:** OWLDataFactory::getSWRLRule() : dropped deprecated id
 
 **method deleted:** IRI::getStart() : use getNamespace()
