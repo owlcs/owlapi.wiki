@@ -1,4 +1,6 @@
-# Java versions supported: Java 7 (minimum), Java 8 (compatible)
+# Java versions supported: 
+* Java 7 (minimum)
+* Java 8 (compatible)
 
 # List of changes by package:
 
