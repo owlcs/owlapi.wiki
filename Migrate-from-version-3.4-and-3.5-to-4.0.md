@@ -1,3 +1,5 @@
+# Java versions supported: Java 7 (minimum), Java 8 (compatible)
+
 # List of changes by package:
 
 ## de.uulm.ecs.ai.owlapi.krssparser
