@@ -165,7 +165,6 @@
 **method change:** ManchesterSyntaxTool<init> : dropped boolean
 ## org.semanticweb.owlapi.change
 
-**generics:** OWLOntologyChangeData is now generic
 ## org.semanticweb.owlapi.io
 
 **Package change:** from org.semanticweb.owlapi.vocab.PrefixOWLOntologyFormat to org.semanticweb.owlapi.formats.PrefixOWLOntologyFormat
@@ -649,8 +648,6 @@
 **class removed:** OWLOntologyManagerProperties
 
 **method removed:** OWLOntologyManager::getProperties()
-
-**Generic types:** OWLOntologyChange is now generic
 
 **class visibility:** InitVisitorFactory : package
 
