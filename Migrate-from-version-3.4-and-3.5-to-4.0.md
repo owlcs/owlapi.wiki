@@ -2,6 +2,51 @@
 * Java 7 (minimum)
 * Java 8 (compatible)
 
+# List of migration changes:
+
+(This list comes from updating the test package for 3.5 to work with 4.0. It is likely to cover most of the compilation errors that typical client code might see)
+
+* `cls.getAnnotationAssertionAxioms(ont);` change to `EntitySearcher.getAnnotationAssertionAxioms(cls, ont);`
+* `cls.getAnnotations(ont);` change to `EntitySearcher.getAnnotations(cls, ont);`
+* `ont.containsAxiom(axiom, false);` change to `EntitySearcher.containsAxiom(axiom, ont,  false);`
+* `Set<OWLLiteral> vals = ind.getDataPropertyValues(property, ont);` change to `Collection<OWLLiteral> vals = EntitySearcher.getDataPropertyValues(ind, property, ont);`
+* `ind.hasObjectPropertyValue(property, value, ont);` change to `EntitySearcher.hasObjectPropertyValue(ind, property, value, ont);`
+* ind.hasNegativeObjectPropertyValue(property, value, ont);` change to `EntitySearcher.hasNegativeObjectPropertyValue(ind, property, value, ont);`
+* `ind.hasObjectPropertyValue(property, value, ont);` change to `EntitySearcher.hasObjectPropertyValue(ind, property, value, ont);`
+* `Set<OWLClassExpression> result = ind.getTypes(ont);` change to `Collection<OWLClassExpression> result = EntitySearcher.getTypes(ind, ont);`
+* `boolean result = ind.hasDataPropertyValue(property, value, ont);` change to `boolean result = EntitySearcher.hasDataPropertyValue(ind, property, value, ont);`
+* `Set<OWLIndividual> result = ind.getObjectPropertyValues(property, ont);` change to `Collection<OWLIndividual> result = EntitySearcher.getObjectPropertyValues(ind, property, ont);`
+* `Set<OWLLiteral> result = ind.getDataPropertyValues(property, ont);` change to `Collection<OWLLiteral> result = EntitySearcher.getDataPropertyValues(ind, property, ont);`
+* `Set<OWLLiteral> result = ind.getNegativeDataPropertyValues(property, ont);` change to `Collection<OWLLiteral> result = EntitySearcher.getNegativeDataPropertyValues(ind, property, ont);`
+* `ind.hasNegativeDataPropertyValue(property, literal, ont);` change to `EntitySearcher.hasNegativeDataPropertyValue(ind, property, literal, ont);`
+* `Set<OWLIndividual> result = ind.getSameIndividuals(ont);` change to `Collection<OWLIndividual> result = EntitySearcher.getSameIndividuals(ind, ont);`
+* `Set<OWLIndividual> result = ind.getDifferentIndividuals(ont);` change to `Collection<OWLIndividual> result = EntitySearcher.getDifferentIndividuals(ind, ont);`
+* `boolean result1 = entity.isDefined(ont);` change to `boolean result1 = EntitySearcher.isDefined(entity, ont);`
+* `Set<OWLClassExpression> result = cls.getSuperClasses(ont);` change to `Collection<OWLClassExpression> result = EntitySearcher.getSuperClasses(cls, ont);`
+* `Set<OWLClassExpression> result = cls.getSubClasses(ont);` change to `Collection<OWLClassExpression> result = EntitySearcher.getSubClasses(cls, ont);`
+* `Set<OWLClassExpression> result = cls.getDisjointClasses(ont);` change to `Collection<OWLClassExpression> result = EntitySearcher.getDisjointClasses(cls, ont);`
+* `Set<OWLClassExpression> result = cls.getEquivalentClasses(ont);` change to `Collection<OWLClassExpression> result = EntitySearcher.getEquivalentClasses(cls, ont);`
+* `Set<OWLIndividual> result = cls.getIndividuals(ont);` change to `Collection<OWLIndividual> result = EntitySearcher.getIndividuals(cls, ont);`
+* `Set<OWLAxiom> result = entity.getReferencingAxioms(ont, false);` change to `Set<OWLAxiom> result =EntitySearcher.getReferencingAxioms(entity, ont);`
+* `Set<OWLDataPropertyExpression> result = property.getDisjointProperties(ont);` change to `Collection<OWLDataPropertyExpression> result = EntitySearcher.getDisjointProperties(property, ont);`
+* `Set<OWLDataPropertyExpression> result = property.getSubProperties(ont);` change to `Collection<OWLDataPropertyExpression> result = EntitySearcher.getSubProperties(property, ont);`
+* `Set<OWLDataPropertyExpression> result = property.getEquivalentProperties(ont);` change to `Collection<OWLDataPropertyExpression> result = EntitySearcher.getEquivalentProperties(property, ont);`
+* `Set<OWLDataPropertyExpression> result = property.getSuperProperties(ont);` change to `Collection<OWLDataPropertyExpression> result = EntitySearcher.getSuperProperties(property, ont);`
+* `Set<OWLDataPropertyExpression> result = property.getDomains(ont);` change to `Collection<OWLDataPropertyExpression> result = EntitySearcher.getDomains(property, ont);`
+* `Set<OWLDataPropertyExpression> result = property.getRanges(ont);` change to `Collection<OWLDataPropertyExpression> result = EntitySearcher.getRanges(property, ont);`
+* `boolean result = property.isFunctional(ont);` change to `boolean result = EntitySearcher.isFunctional(property, ont);`
+* `Map<OWLDataPropertyExpression, Set<OWLLiteral>> result = ind.getDataPropertyValues(ont);` change to `Multimap<OWLDataPropertyExpression, OWLLiteral> result = EntitySearcher.getDataPropertyValues(ind, ont);`
+* `Set<OWLAnnotationAssertionAxiom> result = entity.getAnnotationAssertionAxioms(ont);` change to `Collection<OWLAnnotationAssertionAxiom> result = EntitySearcher.getAnnotationAssertionAxioms( entity,ont);`
+* `boolean result = ont.containsAxiomIgnoreAnnotations(axiom, false);` change to `boolean result = EntitySearcher.containsAxiomIgnoreAnnotations(axiom, ont, false);`
+* `boolean result = property.isAsymmetric(ont);` change to `boolean result = EntitySearcher.isAsymmetric(property, ont);`
+* `boolean result = property.isInverseFunctional(ont);` change to `boolean result = EntitySearcher.isInverseFunctional(property, ont);`
+* `boolean result = property.isSymmetric(ont);` change to `boolean result = EntitySearcher.isSymmetric(property, ont);`
+* `boolean result = property.isReflexive(ont);` change to `boolean result = EntitySearcher.isReflexive(property, ont);`
+* `boolean result = property.isIrreflexive(ont);` change to `boolean result = EntitySearcher.isIrreflexive(property, ont);`
+* `boolean result = property.isTransitive(ont);` change to `boolean result = EntitySearcher.isTransitive(property, ont);`
+* `Set<OWLObjectPropertyExpression> result = property.getInverses(ont);` change to `Collection<OWLObjectPropertyExpression> result = EntitySearcher.getInverses(property, ont);`
+* `Set<OWLObjectPropertyExpression> result = property.isFunctional(ont);` change to `Collection<OWLObjectPropertyExpression> result = EntitySearcher.isFunctional(property, ont);`
+
 # List of changes by package:
 
 ## de.uulm.ecs.ai.owlapi.krssparser
