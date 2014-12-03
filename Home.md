@@ -26,6 +26,7 @@ Reasoners known to support these interfaces and relative factory classes:
 * MORe (`org.semanticweb.more.MOReRLrewReasonerFactory`, version 4 support plans unknown)
 * Elk (`org.semanticweb.elk.owlapi.ElkReasonerFactory`, version 4 support plans unknown)
 * Snorocket (`au.csiro.snorocket.owlapi.SnorocketReasonerFactory`, version 4 support plans unknown)
+
 Note that the information on this list is incomplete and might change without notice: most of these reasoners are developed by third parties. Version 4 support might work out of the box for a few of them, because the `OWLReasoner` interface has not changed, but we have not tried all of them. The reasoners marked with *imminent* and *possible* are reasoners for which an OWLAPI 4 version can be built by checking out the linked repositories.
 
 # History
