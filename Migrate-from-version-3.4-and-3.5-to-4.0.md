@@ -2,6 +2,10 @@
 * Java 7 (minimum)
 * Java 8 (compatible)
 
+# Other migration tricks and tips
+
+These have been exchanged on the mailing list or kindly provided by other users. Find them [here](MigrateTo4Tricks).
+
 # List of migration changes:
 
 (This list comes from updating the test package for 3.5 to work with 4.0. It is likely to cover most of the compilation errors that typical client code might see)
