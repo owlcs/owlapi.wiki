@@ -13,17 +13,20 @@ The OWL API is released under a dual license mode: **LGPL** and **Apache**. Both
 The following components are included:
 * An API for OWL 2.
 * an in-memory reference implementation for this API.
-* RDF/XML, OWL/XML, OWL Functional Syntax, Manchester OWL Syntax, Turtle, KRSS and OBO Flat file parsers and renderers.
-* Reasoner interfaces for external reasoners.
+* RDF/XML, OWL/XML, OWL Functional Syntax, Manchester OWL Syntax, Turtle, KRSS and OBO Flat file parsers and renderers - extended in version 4 to also use the [RIO parsers](http://rdf4j.org/sesame/2.7/docs/users.docbook?view).
+* Reasoner interfaces for external reasoners. 
 
-Reasoners known to support these interfaces are:
-* FaCT++
-* HermiT
-* Pellet
-* Racer
-* JFact
-* Chainsaw
-
+Reasoners known to support these interfaces and relative factory classes:
+* FaCT++ (`uk.ac.manchester.cs.factplusplus.owlapiv3.FaCTPlusPlusReasonerFactory`, version 4 support [imminent](https://bitbucket.org/ignazio1977/factplusplus))
+* HermiT (`org.semanticweb.HermiT.Reasoner.ReasonerFactory`, version 4 support [possible](https://github.com/ignazio1977/hermit-reasoner))
+* Pellet (`com.clarkparsia.pellet.owlapiv3.PelletReasonerFactory`, version 4 support [possible](https://github.com/ignazio1977/pellet))
+* JFact (`uk.ac.manchester.cs.jfact.JFactFactory`, version 4 support [ready](http://sourceforge.net/projects/jfact/files/jfact-1.2.3.jar%20%28OWLAPI%203.5.0%20and%20Protege%20plugin%29/download))
+* Chainsaw (to be built manually)
+* TrOWL (`eu.trowl.owlapi3.rel.reasoner.dl.RELReasonerFactory`, version 4 support plans unknown)
+* MORe (`org.semanticweb.more.MOReRLrewReasonerFactory`, version 4 support plans unknown)
+* Elk (`org.semanticweb.elk.owlapi.ElkReasonerFactory`, version 4 support plans unknown)
+* Snorocket (`au.csiro.snorocket.owlapi.SnorocketReasonerFactory`, version 4 support plans unknown)
+Note that the information on this list is incomplete and might change without notice: most of these reasoners are developed by third parties. Version 4 support might work out of the box for a few of them, because the `OWLReasoner` interface has not changed, but we have not tried all of them. The reasoners marked with *imminent* and *possible* are reasoners for which an OWLAPI 4 version can be built by checking out the linked repositories.
 
 # History
 
@@ -36,7 +39,8 @@ and [TONES](http://www.tonesproject.org) projects.
 Version 3.0.0 was developed primarily at the University of Manchester.
 
 More recent versions, starting with 3.3.0, are maintained by Matthew Horridge, currently in Stanford, 
-and Ignazio Palmisano, currently a visiting fellow at Manchester University. 
+and Ignazio Palmisano, currently a visiting fellow at Manchester University.
+Version 4 has seen also significant contributions by [Peter Ansell](https://github.com/ansell) and [Simon Spero](https://github.com/sesuncedu).
 Many contributions and bug fixes have also been provided by the OWL API users community, 
 which can be found on the [OWLAPI mailing list](mailto:owlapi-developer@lists.sourceforge.net).
 
@@ -46,10 +50,7 @@ Other contributors include:
 
 # Future directions
 
-Version 4.0.0 is the next version of the OWL API, currently very much in flux in terms of 
-features and design. If you fancy getting involved, or have dreams for great new features, 
-or even if you are irked by some parts of the current design and wish to have your pain eased,
-you are welcome to propose them: fill in an issue or email the list with your proposal.
+Version 4.0.1 is the current main version of the OWL API. Version 5 is in the works, with Java 8 features such as streams and lambdas. Features for this version are still being dreamed and designed, so if you have a pet peeve or a great idea you'd like to share, please do so :-) fill in an issue or email the list with your proposal.
 Or, implement the change you would like to see in the API and issue a pull request.
 
 # Documentation
