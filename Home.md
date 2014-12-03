@@ -1,6 +1,6 @@
 # The OWL API
 
-[Download the latest release](https://sourceforge.net/projects/owlapi/files/) or search for it on [Maven Central](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22net.sourceforge.owlapi%22).
+[Download the latest release](https://sourceforge.net/projects/owlapi/files/) or search for it on [Maven Central](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22net.sourceforge.owlapi%22). Release notes for this version are available [here](../ReleaseNotes4.0.1).
 
 Planning to upgrade to version 4? List of changes that need to be made to migrate from versions 3.4 and 3.5 [here](Migrate-from-version-3.4-and-3.5-to-4.0).
 
