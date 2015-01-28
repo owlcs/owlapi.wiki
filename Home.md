@@ -4,6 +4,8 @@
 
 Planning to upgrade to version 4? List of changes that need to be made to migrate from versions 3.4 and 3.5 [here](Migrate-from-version-3.4-and-3.5-to-4.0).
 
+Looking for support? Subscribe to [OWLAPI mailing list](mailto:owlapi-developer@lists.sourceforge.net).
+Alternatively, raise an issue and mark it as a question here on GitHub on the (Issues)[https://github.com/owlcs/owlapi/issues] page. You can also ask questions on StackOverflow and mark them with `owl-api`, and the same can be done on (answers.semanticweb.com)[http://answers.semanticweb.com/].
 
 The **OWL API** is a **Java** API for creating, parsing, manipulating and 
 serialising **OWL Ontologies**. Version 3.1 and newer ones are designed for [OWL 2](http://www.w3.org/2007/OWL/)
