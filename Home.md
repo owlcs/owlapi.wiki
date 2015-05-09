@@ -53,7 +53,7 @@ Other contributors include:
 
 # Future directions
 
-Version 4.0.1 is the current main version of the OWL API. Version 5 is in the works, with Java 8 features such as streams and lambdas. Features for this version are still being dreamed and designed, so if you have a pet peeve or a great idea you'd like to share, please do so :-) fill in an issue or email the list with your proposal.
+Version 4.0.2 is the current main version of the OWL API. Version 5 is in the works, with Java 8 features such as streams and lambdas. Features for this version are still being dreamed and designed, so if you have a pet peeve or a great idea you'd like to share, please do so :-) fill in an issue or email the list with your proposal.
 Or, implement the change you would like to see in the API and issue a pull request.
 
 # Documentation
