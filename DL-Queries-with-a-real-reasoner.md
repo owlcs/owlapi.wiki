@@ -1,4 +1,4 @@
-The [DL Query Example](https://github.com/owlcs/owlapi/tree/master/contract/src/test/java/org/coode/owlapi/examples) class presents a DL parsing program that uses the `StructuralReasoner` as a reasoner.
+The [DL Query Example](https://github.com/owlcs/owlapi/tree/version3/contract/src/test/java/org/coode/owlapi/examples) class presents a DL parsing program that uses the `StructuralReasoner` as a reasoner.
 The choice of this particular reasoner is dictated by the fact that the code is contained inside the OWL API and therefore must not contain references to libraries which are not included in the API.
 
 However, this has confused some readers: 'how comes no results are displayed in my queries?' is a common question.
