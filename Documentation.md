@@ -1,5 +1,5 @@
 # Javadoc
-[Javadoc](http://owlcs.github.io/owlapi/apidocs_4_0_2/index.html) for the API is available online and included in the [distribution](https://sourceforge.net/projects/owlapi/files).
+[Javadoc](http://owlcs.github.io/owlapi/apidocs_4_1_0/index.html) for the API is available online and included in the [distribution](https://sourceforge.net/projects/owlapi/files).
 
 # HOWTO
 
