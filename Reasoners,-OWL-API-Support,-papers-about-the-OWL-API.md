@@ -29,7 +29,7 @@ adapter through JNI, so to use it you will have to set up your JNI properties as
 # Support for OWL API
 
 Looking for support? Subscribe to [OWLAPI mailing list](mailto:owlapi-developer@lists.sourceforge.net).
-Alternatively, raise an issue and mark it as a question here on GitHub on the (Issues)[https://github.com/owlcs/owlapi/issues] page. You can also ask questions on StackOverflow and mark them with `owl-api`, and the same can be done on (answers.semanticweb.com)[http://answers.semanticweb.com/].
+Alternatively, raise an issue and mark it as a question here on GitHub on the [Issues](https://github.com/owlcs/owlapi/issues) page. You can also ask questions on StackOverflow and mark them with `owl-api`, and the same can be done on [answers.semanticweb.com](http://answers.semanticweb.com/).
 
 ## Issues and feature requests
 
