@@ -44,3 +44,9 @@ All functionality should be usable through the interface - one
 difference between old and new is that the string to parse used to be
 passed in the constructor of the object, and is now set with
 setStringToParse().
+
+
+From Vincent Vialard
+
+- `OWLManager.createOWLOntologyManager(OWLDataFactory dataFactory)` is no longer available. Skip the argument to fix.
+- `OWLOntologyID.getOntologyIRI()` now returns `Optional<IRI>`, replace calls with `.getOntologyIRI().get()`. Same goes for `OntologyID::getVersionIRI()` and `OntologyID::getDefaultDocumentIRI()`.
