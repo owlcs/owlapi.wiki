@@ -2,7 +2,7 @@
 
 [Download the latest release](https://github.com/owlcs/releases) or search for it on [Maven Central](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22net.sourceforge.owlapi%22). Release notes for this version are available [here](ReleaseNotes).
 
-Planning to upgrade to version 5? List of changes that need to be made to migrate from versions 4[here](Migrate-to-version-5).
+Planning to upgrade to version 5? List of changes that need to be made to migrate from versions 4 [here](Migrate-to-version-5).
 
 Planning to upgrade to version 4? List of changes that need to be made to migrate from versions 3.4 and 3.5 [here](Migrate-from-version-3.4-and-3.5-to-4.0).
 
