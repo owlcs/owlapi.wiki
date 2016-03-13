@@ -24,7 +24,7 @@ Reasoners known to support these interfaces and relative factory classes:
 * FaCT++ (`uk.ac.manchester.cs.factplusplus.owlapiv3.FaCTPlusPlusReasonerFactory`, version 4 support [imminent](https://bitbucket.org/dtsarkov/factplusplus/)) FaCT++ 1.6.3 works with OWLAPI 4, although it was released before 4.0.0 was released.
 * HermiT (`org.semanticweb.HermiT.ReasonerFactory`, version 4.1.3 support [here](http://search.maven.org/#artifactdetails%7Cnet.sourceforge.owlapi%7Corg.semanticweb.hermit%7C1.3.8.413%7Cbundle), version 5.0.0 support [here](http://search.maven.org/#artifactdetails%7Cnet.sourceforge.owlapi%7Corg.semanticweb.hermit%7C1.3.8.500%7Cbundle)) This is a fork whose purpose is to allow compatibility with 4.1.3 and 5.0.0.
 * Pellet (`com.clarkparsia.pellet.owlapiv3.PelletReasonerFactory`, version 4 support [available](https://github.com/ignazio1977/pellet/blob/releases/pellet-2.4.0-ignazio1977-dist.zip)) This is a fork of Pellet whose express purpose is to provide compatibility with OWLAPI 4.0.2. 
-* JFact (`uk.ac.manchester.cs.jfact.JFactFactory`, version 4 support [ready](https://github.com/owlcs/jfact/tree/version4)) Download version 4.0.3 from Maven Central.
+* JFact (`uk.ac.manchester.cs.jfact.JFactFactory`, version 4 support [ready](https://github.com/owlcs/jfact/tree/version4)) Download version 4.0.3 from Maven Central. Version 5 support [ready](https://github.com/owlcs/jfact/tree/version5) Download version 5.0.0 from Maven Central.
 * Chainsaw (to be built manually)
 * TrOWL (`eu.trowl.owlapi3.rel.reasoner.dl.RELReasonerFactory`, version 4 support plans unknown)
 * MORe (`org.semanticweb.more.MOReRLrewReasonerFactory`, version 4 support plans unknown)
