@@ -1,3 +1,142 @@
+5.0.1 19 March 2016
+
+Bug fixes:
+
+*    Fix Fixing punnings fails on dp subDataPropertyOf rdfs:label #505
+*    "Dumping remaining triples" displayed when no triples left #502
+*    Fix Annotations lost on entity renaming of SWRLRules #501
+*    Fix Profile validation throws exception on ontology annotations #498
+*    Fix RDF/XML parser failing to load ontology containing XMLLiteral #496
+*    Fix #489 makeLoadImportRequest log should be a warning #489
+*    Fix Anonymous individuals parsing problems #494
+*    Fix Saving fails for ontologies containing XMLLiteral #495
+*    Fix Anonymous individuals parsing problems #494
+
+5.0.0 28 February 2015
+
+Features:
+
+*    Allow overridable and defaultable properties
+*    FaCT++ AD implementation from OWLAPITOOLS
+*    Add OWLObjectTransformer to replace any part of an ontology
+*    Add HasOperands interface
+*    Ad componentsWithoutAnnotations() to simplify equalsIgnoreAnnotations
+*    Add componentsAnnotationsFirst() to OWLObject
+*    Add component() to OWLObject to create a common interface for hashcode
+*    Add rdf:langString data type
+*    commons-rdf-api integration
+*    Add InferenceDepth and convenience methods to OWLReasoner
+*    OWLRDFConsumer fills guessed type declaration table with blank nodes
+*    Marked methods returning sets where a stream is available as deprecated
+*    Update guice version to beta 5
+*    Replace Google Optional with Java 8 Optional (#250)
+*    OWLProfileViolationVisitorEx returns Optional<T> rather than nulls
+*    Add default methods to OWLOntology for direct add/remove of axioms
+*    Added a getFormat method to OWLOntology
+*    Merged visitor adapters into the interfaces with default methods
+*    isAvailable/get pattern in OWLOntologyDocumentSource changed to Optional
+*    OWLOntology.getReferencingAxioms() finds any of the OWLPrimitive objects
+*    Enabled OWLOntologyManager to build and keep an OntologyConfigurator instance
+*    Declaration of save methods on OWLOntology
+*    OWLAPI 5 uses Java 8
+
+4.2.3 19 March 2016
+
+Bug fixes:
+
+*    Fix Fixing punnings fails on dp subDataPropertyOf rdfs:label #505
+
+4.2.2 15 March 2016
+
+Bug fixes:
+
+*    Fix RDF/XML parser failing to load ontology containing XMLLiteral #496
+*    Fix Profile validation throws exception on ontology annotations #498
+*    Fix Annotations lost on entity renaming of SWRLRules #501
+*    Fix "Dumping remaining triples" displayed when no triples left #502
+
+4.2.1 5 March 2016
+
+Bug fixes:
+
+*    Fix Anonymous individuals parsing problems #494
+*    Fix makeLoadImportRequest log should be a warning #489
+*    Fix Saving fails for ontologies containing XMLLiteral #495
+
+4.2.0 28 February 2016
+
+Features:
+
+*    Allow overridable and defaultable properties
+
+Bug fixes:
+
+*    Fix EntitySearcher.getDomains(OWLAnnotationProperty, OWLOntology) returns the range axioms instead of the domain axioms #492
+
+4.1.4 3 February 2016
+
+Features:
+
+*    Add OWLObjectTransformer to replace any part of an ontology #487
+*    Add OWLLiteralReplacer to replace literals with different values #487
+*    Throw error on malformed ontologies when parsing is strict (avoid Error1 classes) #444
+
+Bug fixes:
+
+*    Fix RBox axiom types #479
+*    Fix Parsing of nested anonymous nodes broken in 4.1.1 #478
+*    Fix Error in rdf handling of deep nested annotations
+*    Fix EntitySearcher.subPropertiesFilter is broken #486
+*    Fix Cyclic imports cause illegal punning #483
+*    Fix OWLOntologyManager.copyOntology does not copy imports #480
+*    Fix Changes not successfully applied broadcasted as applied #476
+*    Add restriction on aduna packages #471
+*    Fix BOM removal wrapper is applied to all input streams #212
+*    Fix Serialization into incorrect OWL syntax #468
+*    Fix Constraint Sesame Versions in OSGi Imports #471
+*    Fix ExplanationOrdererImpl.SeedExtractor throws exception #469
+*    Fix for Multiple nested annotations fail in RDF/XML #470
+
+4.1.0 25 October 2015
+
+Features:
+
+*    Port protege-owlapi concurrency support to the OWL API
+*    Enabled the creation of a concurrent manager
+*    Part of Add transactional support to OWLOntology #382 : ability to rollback the application of a set of changes if one fails. Added a ChangeApplied.NO_OPERATION to track those changes that did not have any effect (e.g., adding an axiom that is already present or removing an axiom that is not present).
+*    ManchesterOWLSyntaxParser could use a convenience method parseClassExpression(String s) #384
+*    Add setting to use labels as banner comment or use IRIs as before
+*    Add config to switch saving all anon individuals
+*    Enforce correct argument types for OWLObjectInverseProperty in default impl
+*    Add control flag to structure walking to allow annotations to be walked
+*    Reduce space used by OBO Parser
+*    update jackson dependency to 2.5.1
+
+Bug fixes:
+
+*    OWLImmutableOntologyImpl.asSet() assumes input iterable is coming from a duplicate free collection #404
+*    OWLOntologyManagerImpl.getVersions() calls get() on Optional without checking if the contained value is present #401
+*    OWLOntologyManagerImpl tests storers with keys rather than canStoreOntology #400
+*    setOntologyLoaderConfigurationProvider should accept a javax.inject.Provider #399
+*    Cleaned distribution jar
+*    Losing Annotations on Annotation Assertion Axioms #406
+*    Return types of RemoveAxiom(s) vs. AddAxiom(s) #408
+*    Examples file needs review #407
+*    BFO fails to load in API version 4.0.X #405
+*    Fix RDF/XML renderer does not like properties using urns (or almost urns) #301
+*    All anonymous individuals are remapped consistently upon loading. #443
+*    Only output node id for anonymous individuals if needed
+*    Anon individuals appearing more than once as objects #443
+*    Sort annotation assertions on output for manchester syntax #332
+*    OWL 2 profile validation mistakes #435
+*    [Typedef] created_by don't support space #419
+*    ttl namespace abbreviations not preserved on serialization #421
+*    Use EntitySearcher.getAnnotationObjects() when interested only in the object of annotation assertion axioms on an entity rather than the annotations on the annotation assertion axioms.
+*    convincing owlapi-distribution to export rio dependencies
+*    RDF issues testing 4.1.0 RC 1 #412
+*    Annotation subproperty/domain/range disappear after save/load cycle (punning enhancement) #351
+
+
 4.0.2 17 April 2015
 
 Features:
