@@ -28,7 +28,7 @@ Reasoners known to support these interfaces and relative factory classes:
 * Chainsaw (to be built manually)
 * TrOWL (`eu.trowl.owlapi3.rel.reasoner.dl.RELReasonerFactory`, version 4 support plans unknown)
 * MORe (`org.semanticweb.more.MOReRLrewReasonerFactory`, version 4 support plans unknown)
-* Elk (`org.semanticweb.elk.owlapi.ElkReasonerFactory`, version 4 support plans unknown)
+* ELK (`org.semanticweb.elk.owlapi.ElkReasonerFactory`, version 4 support [ready](https://github.com/liveontologies/elk-reasoner))
 * Snorocket (`au.csiro.snorocket.owlapi.SnorocketReasonerFactory`, version 4 support [ready](https://github.com/aehrc/snorocket)) The latest master is compatible with OWLAPI 4.0.2.
 
 Note that the information on this list is incomplete and might change without notice: most of these reasoners are developed by third parties. Version 4 support might work out of the box for a few of them, because the `OWLReasoner` interface has not changed, but we have not tried all of them. The reasoners marked with *imminent* and *possible* are reasoners for which an OWLAPI 4 version can be built by checking out the linked repositories.
