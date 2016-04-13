@@ -7,12 +7,12 @@ In order to use the API in your own applications, you should [download](https://
 and ensure that all of the jar files are in the application classpath.
 
 Alternatively, use a [Maven dependency](http://search.maven.org/#artifactdetails%7Cnet.sourceforge.owlapi%7Cowlapi-distribution%7C3.4.5%7Cbundle)
- (this example is for 4.1.2, most recent release)
+ (this example is for 4.2.3, most recent release for version 4)
 
     <dependency>
         <groupId>net.sourceforge.owlapi</groupId>
         <artifactId>owlapi-distribution</artifactId>
-        <version>4.1.2</version>
+        <version>4.2.3</version>
     </dependency>
 
 ## Java version: 6 or newer.
