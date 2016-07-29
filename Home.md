@@ -82,4 +82,4 @@ Some of the OWL API developers are proud to use [IntelliJ](http://www.jetbrains.
 
 ## Eclipse
 
-... while others are happy with [Eclipse](www.eclipse.org).
+... while others are happy with [Eclipse](http://www.eclipse.org).
