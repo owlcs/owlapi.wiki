@@ -77,7 +77,7 @@ for profiling Java and .NET applications.
 
 ## IntelliJ
 
-Some of the OWL API developers are proud to use [IntelliJ](http://www.jetbrains.com/idea)
+Some of the OWL API developers are proud to use [IntelliJ IDEA](http://www.jetbrains.com/idea)
 ![The best Java IDE](http://www.jetbrains.com/idea/opensource/img/all/banners/idea120x30_blue.gif)
 
 ## Eclipse
