@@ -76,9 +76,12 @@ and free licenses were provided to the OWL API developers.
 for profiling Java and .NET applications.
 
 ## IntelliJ
+<div>
+<img width="50px" src="http://s18.postimg.org/6gcq0qtih/intellij_idea_logo_400x400.png"/>
+</div>
 
 Some of the OWL API developers are proud to use [IntelliJ IDEA](http://www.jetbrains.com/idea)
-![The best Java IDE](http://www.jetbrains.com/idea/opensource/img/all/banners/idea120x30_blue.gif)
+
 
 ## Eclipse
 
