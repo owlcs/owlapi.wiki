@@ -7,7 +7,7 @@ Imports declarations are only resolved automatically during ontology loading; to
     OWLOntologyManager m=...
     OWLOntology o=... (m is the manager for o)
     OWLImportsDeclaration importDeclaration=m.getOWLDataFactory().getOWLImportsDeclaration(IRI.create("http://domain.for.import.ontology/importedontology"));
-    m.applychange(new AddImport(o, importDeclaration));
+    m.applyChange(new AddImport(o, importDeclaration));
     // Save the ontology at this point
 
 
