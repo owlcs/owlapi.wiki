@@ -21,10 +21,10 @@ The following components are included:
 * Reasoner interfaces for external reasoners. 
 
 Reasoners known to support these interfaces and relative factory classes:
-* FaCT++ (`uk.ac.manchester.cs.factplusplus.owlapiv3.FaCTPlusPlusReasonerFactory`, version 4 support [imminent](https://bitbucket.org/dtsarkov/factplusplus/)) FaCT++ 1.6.3 works with OWLAPI 4, although it was released before 4.0.0 was released.
-* HermiT (`org.semanticweb.HermiT.ReasonerFactory`, version 4.1.3 support [here](http://search.maven.org/#artifactdetails%7Cnet.sourceforge.owlapi%7Corg.semanticweb.hermit%7C1.3.8.413%7Cbundle), version 5.0.0 support [here](http://search.maven.org/#artifactdetails%7Cnet.sourceforge.owlapi%7Corg.semanticweb.hermit%7C1.3.8.500%7Cbundle)) This is a fork whose purpose is to allow compatibility with 4.1.3 and 5.0.0.
-* Pellet (`com.clarkparsia.pellet.owlapiv3.PelletReasonerFactory`, version 4 support [available](https://github.com/ignazio1977/pellet/blob/releases/pellet-2.4.0-ignazio1977-dist.zip)) This is a fork of Pellet whose express purpose is to provide compatibility with OWLAPI 4.0.2. 
-* JFact (`uk.ac.manchester.cs.jfact.JFactFactory`, version 4 support [ready](https://github.com/owlcs/jfact/tree/version4)) Download version 4.0.3 from Maven Central. Version 5 support [ready](https://github.com/owlcs/jfact/tree/version5) Download version 5.0.0 from Maven Central.
+* FaCT++ (`uk.ac.manchester.cs.factplusplus.owlapiv3.FaCTPlusPlusReasonerFactory`, version 4 support [ready](https://bitbucket.org/dtsarkov/factplusplus/)) FaCT++ 1.6.4 works with OWLAPI 4.
+* HermiT (`org.semanticweb.HermiT.ReasonerFactory`, version 4.3.1 support [here](http://search.maven.org/#artifactdetails%7Cnet.sourceforge.owlapi%7Corg.semanticweb.hermit%7C1.3.8.431%7Cbundle), version 5.1.0 support [here](http://search.maven.org/#artifactdetails%7Cnet.sourceforge.owlapi%7Corg.semanticweb.hermit%7C1.3.8.510%7Cbundle)) This is a fork whose purpose is to allow compatibility with 4.3.1 and 5.!.0.
+* Pellet (`com.clarkparsia.pellet.owlapiv3.PelletReasonerFactory`, version 4 support [available](https://github.com/ignazio1977/pellet/blob/releases/pellet-2.4.0-ignazio1977-dist.zip)) This is a fork of Pellet whose express purpose is to provide compatibility with OWLAPI 4.0.2. See [Openllet](https://github.com/Galigator/openllet) for an OWLAPI 5 compliant version.
+* JFact (`uk.ac.manchester.cs.jfact.JFactFactory`, version 4 support [ready](https://github.com/owlcs/jfact/tree/version4)) Download version 4.0.4 from Maven Central. Version 5 support [ready](https://github.com/owlcs/jfact/tree/version5) Download version 5.0.1 from Maven Central.
 * Chainsaw (to be built manually)
 * TrOWL (`eu.trowl.owlapi3.rel.reasoner.dl.RELReasonerFactory`, version 4 support plans unknown)
 * MORe (`org.semanticweb.more.MOReRLrewReasonerFactory`, version 4 support plans unknown)
@@ -44,8 +44,8 @@ and [TONES](http://www.tonesproject.org) projects.
 Version 3.0.0 was developed primarily at the University of Manchester.
 
 More recent versions, starting with 3.3.0, are maintained by Matthew Horridge, currently in Stanford, 
-and Ignazio Palmisano, currently a visiting fellow at Manchester University.
-Version 4 has seen also significant contributions by [Peter Ansell](https://github.com/ansell) and [Simon Spero](https://github.com/sesuncedu).
+and Ignazio Palmisano, currently an Open Source developer in his spare time, coding under cover of the dark, not the developer the OWL API deserves but the one it needs (No, I'm not BatMan).
+Version 4 and 5 have seen also significant contributions by [Peter Ansell](https://github.com/ansell) and [Simon Spero](https://github.com/sesuncedu).
 Many contributions and bug fixes have also been provided by the OWL API users community, 
 which can be found on the [OWLAPI mailing list](mailto:owlapi-developer@lists.sourceforge.net).
 
@@ -55,7 +55,7 @@ Other contributors include:
 
 # Future directions
 
-Version 4.2.3 and 5.0.1 are the current main version of the OWL API.
+Version 4.3.1 and 5.1.0 are the current main version of the OWL API.
 
 If you have a pet peeve or a great idea you'd like to share, please do so :-) fill in an issue or email the list with your proposal.
 Or, implement the change you would like to see in the API and issue a pull request.
