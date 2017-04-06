@@ -1,31 +1,26 @@
 # Javadoc
-[Javadoc](http://owlcs.github.io/owlapi/apidocs_4_2_3/index.html) for the API is available online and included in the [distribution](https://sourceforge.net/projects/owlapi/files).
+[Javadoc](http://owlcs.github.io/owlapi/apidocs_4/index.html) for the API is available online and included in the [distribution](https://github.com/owlcs/releases/tree/master/owlapi) - also available on Maven [Central](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22net.sourceforge.owlapi%22%20a%3A%22owlapi-distribution%22).
 
 # HOWTO
 
-In order to use the API in your own applications, you should [download](https://sourceforge.net/projects/owlapi/files) the latest binary release 
+In order to use the API in your own applications, you should [download](https://github.com/owlcs/releases/tree/master/owlapi) the latest binary release 
 and ensure that all of the jar files are in the application classpath.
 
-Alternatively, use a [Maven dependency](http://search.maven.org/#artifactdetails%7Cnet.sourceforge.owlapi%7Cowlapi-distribution%7C3.4.5%7Cbundle)
- (this example is for 4.2.3, most recent release for version 4)
+Alternatively, use a [Maven dependency](http://search.maven.org/#artifactdetails%7Cnet.sourceforge.owlapi%7Cowlapi-distribution%7C5.1.0%7Cbundle)
+ (this example is for 5.1.0, most recent release for version 5)
 
     <dependency>
         <groupId>net.sourceforge.owlapi</groupId>
         <artifactId>owlapi-distribution</artifactId>
-        <version>4.2.3</version>
+        <version>5.1.0</version>
     </dependency>
 
-## Java version: 6 or newer.
-OWL API 3.5.x requires Java 6 or newer. It has been compiled and tested on Oracle JDK 8, and built with JDK 7 and 8.
-If you find it not working on any JRE 6 or newer, please let us know in the bug section.
-
-OWL API 4 requires Java 7 or newer. It has been built with Java 7 and Java 8.
+## Java version: 8 or newer.
+OWL API 5.x requires Java 8. OWLAPI 4.x requires Java 7.
+OWL API 3.5.x requires Java 6. All are compiled and tested on Oracle JDK 8.
 
 ## Build your own
-If you want to check out the source code and build the binaries yourself, 
-you can either use ANT (build file is in the antbuild folder) or Maven. 
-Maven is the build system currently used for official builds, and it 
-includes OSGI compatibility in the builds (experimental feature).
+If you want to check out the source code and build the binaries yourself using Maven.
 
 
 # Programming with the OWL API
