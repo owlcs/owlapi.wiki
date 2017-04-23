@@ -6,7 +6,7 @@
 In order to use the API in your own applications, you should [download](https://github.com/owlcs/releases/tree/master/owlapi) the latest binary release 
 and ensure that all of the jar files are in the application classpath.
 
-Alternatively, use a [Maven dependency](http://search.maven.org/#artifactdetails%7Cnet.sourceforge.owlapi%7Cowlapi-distribution%7C5.1.0%7Cbundle)
+To do so, we strongly recommend you use a dependency management tool; for example you can use Maven. A [Maven dependency](http://search.maven.org/#artifactdetails%7Cnet.sourceforge.owlapi%7Cowlapi-distribution%7C5.1.0%7Cbundle)
  (this example is for 5.1.0, most recent release for version 5)
 
     <dependency>
