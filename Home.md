@@ -17,7 +17,7 @@ The OWL API is released under a dual license mode: **LGPL** and **Apache**. Both
 The following components are included:
 * An API for OWL 2.
 * an in-memory reference implementation for this API.
-* RDF/XML, OWL/XML, OWL Functional Syntax, Manchester OWL Syntax, Turtle, KRSS and OBO Flat file parsers and renderers - extended in version 4 to also use the [RIO parsers](http://rdf4j.org/sesame/2.7/docs/users.docbook?view).
+* RDF/XML, OWL/XML, OWL Functional Syntax, Manchester OWL Syntax, Turtle, KRSS and OBO Flat file parsers and renderers - extended in version 4 to also use the [RIO parsers](http://docs.rdf4j.org/).
 * Reasoner interfaces for external reasoners. 
 
 Reasoners known to support these interfaces and relative factory classes:
