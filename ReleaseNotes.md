@@ -1,3 +1,22 @@
+5.1.4 04 Jan 2018
+
+Features:
+
+*    Support Authorization header in remote loading
+
+Bug fixes:
+
+*    Fix Problem saving ontologies in Turtle #719
+*    Fix Null pointer in OWLObjectPropertyManager #723
+*    Remove com.google.inject and add exclusion of javax.annotation. #720
+
+
+5.1.3 04 Nov 2017
+
+Features:
+
+* Performance improvements on parsing of large ontologies.
+
 5.1.2 13 Oct 2017
 
 Features:
