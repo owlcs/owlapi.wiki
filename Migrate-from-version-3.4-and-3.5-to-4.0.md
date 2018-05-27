@@ -10,6 +10,12 @@ These have been exchanged on the mailing list or kindly provided by other users.
 
 (This list comes from updating the test package for 3.5 to work with 4.0. It is likely to cover most of the compilation errors that typical client code might see)
 
+* `org.coode.owlapi.obo.parser.OBOOntologyFormat` renamed to `OBODocumentFormat`.
+* `org.coode.owlapi.turtle.TurtleOntologyFormat` renamed to `TurtleDocumentFormat`.
+* `org.semanticweb.owlapi.io.OWLFunctionalSyntaxOntologyFormat` renamed to `FunctionalSyntaxDocumentFormat`.
+* `org.semanticweb.owlapi.io.OWLXMLOntologyFormat` renamed to `OWLXMLDocumentFormat`.
+* `org.semanticweb.owlapi.io.RDFXMLOntologyFormat` renamed to `RDFXMLDocumentFormat`.
+* `org.semanticweb.owlapi.model.OWLOntologyFormat` renamed to `OWLDocumentFormat`.
 * `ontology.getOntologyID().getOntologyIRI()` returns an `Optional` now; beware of using it in string concatenations without adding a `get()` call - the IRIs created will be different.
 * `cls.getAnnotationAssertionAxioms(ont);` change to `EntitySearcher.getAnnotationAssertionAxioms(cls, ont);`
 * `cls.getAnnotations(ont);` change to `EntitySearcher.getAnnotations(cls, ont);`
