@@ -1,6 +1,6 @@
 # I am new to Java and new to OWL API: how do I start?
 
-OWL API is a Java library; what it means is that yo do not need to _install_ it like an application; you _use_ it from an application you're writing.
+OWL API is a Java library; what it means is that you do not need to _install_ it like an application; you _use_ it from an application you're writing.
 
 Setting up your system to use the OWL API can be done in two main ways:
 
