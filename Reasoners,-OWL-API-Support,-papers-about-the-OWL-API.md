@@ -42,7 +42,7 @@ Alternatively, raise an issue and mark it as a question here on GitHub on the [I
 
 ## Issues and feature requests
 
-Please, feel free to create issues here on GitHub or on our [SourceForge site](http://owlapi.sourceforge.net).
+Please, feel free to create issues here on [GitHub](https://github.com/owlcs/owlapi/issues).
 
 Please note that support is provided on a 'best effort' basis - we do our best to help understanding the API and identifying bugs, provide workarounds and fixes, but you will be expected to actively contribute to
 resolve the issue. Provide code snippets, stack traces, examples of troublesome ontologies, detailed
